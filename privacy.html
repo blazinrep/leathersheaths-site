@@ -3,19 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Consent Mode v2 default & CMP coordination (must load before AdSense & GA4) -->
+    <!-- AdSense site ownership verification (zero-script meta tag; Auto Ads disabled) -->
+    <meta name="google-adsense-account" content="ca-pub-7308855805307493">
+    <!-- Basic Consent Mode v2 controller: GA4 & AdSense tags stay blocked until consent -->
     <script src="/consent.js"></script>
-    <!-- AdSense ownership verification & Google certified CMP delivery (Auto Ads disabled) -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7308855805307493"
-         crossorigin="anonymous"></script>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SBN1T1L8JZ"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-SBN1T1L8JZ');
-    </script>
+    <!-- Google Certified CMP (Privacy & Messaging / Funding Choices) initializes independently -->
+    <script async src="https://fundingchoicesmessages.google.com/i/pub-7308855805307493?ers=1"></script>
+    <script>(function(){function signalGooglefcPresent(){if(!window.frames['googlefcPresent']){if(document.body){var iframe=document.createElement('iframe');iframe.style='width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
     <title>Privacy Policy | Leathersheaths.net</title>
     <meta name="description" content="Privacy Policy for Leathersheaths.net (Gill's Custom Leather): how Google Analytics 4, Google AdSense, affiliate links, embedded YouTube videos, cookies, and consent choices work on this site.">
     <link rel="canonical" href="https://leathersheaths.net/privacy">
@@ -189,18 +183,22 @@
         </div>
 
         <div class="section-block">
-            <h2>2. Consent Management &amp; Withdrawing Consent</h2>
+            <h2>2. Basic Consent Mode, Certified CMP &amp; Withdrawing Consent</h2>
             <p>
-                We use Google&rsquo;s certified Consent Management Platform (Google AdSense Privacy &amp; Messaging)
-                alongside <strong>Google Consent Mode v2</strong>. Analytics permissions (<code>analytics_storage</code>)
+                We use Google&rsquo;s certified Consent Management Platform (Google AdSense Privacy &amp; Messaging,
+                loaded independently via <code>fundingchoicesmessages.google.com</code>) together with
+                <strong>Google Basic Consent Mode (v2)</strong>. Analytics permissions (<code>analytics_storage</code>)
                 and advertising permissions (<code>ad_storage</code>, <code>ad_user_data</code>,
-                <code>ad_personalization</code>) are managed separately. Non-essential analytics and advertising
-                storage default to denied until consent is granted.
+                <code>ad_personalization</code>) are managed separately. Under Basic Consent Mode, neither Google
+                Analytics 4 nor Google AdSense scripts load until the applicable consent permission is granted.
             </p>
             <p>
-                You can review, change, or withdraw your analytics and advertising consent at any time using the
+                Where Google&rsquo;s regional certified CMP applies (such as in the EEA, UK, or Switzerland), its
+                decisions are authoritative &mdash; local controls never override a rejection made in Google&rsquo;s
+                CMP. You can review, adjust, or withdraw your analytics and advertising consent at any time using the
                 button below or the <strong>Privacy &amp; Cookie Settings</strong> link in the footer of every page.
-                Withdrawing analytics consent also clears Google Analytics cookies stored in your browser for this domain.
+                Withdrawing analytics consent disables Google Analytics and clears Google Analytics cookies stored in
+                your browser for this domain.
             </p>
             <p>
                 <button type="button" class="consent-btn" data-open-consent>Open Privacy &amp; Cookie Settings</button>
@@ -210,9 +208,10 @@
         <div class="section-block">
             <h2>3. Google Analytics 4</h2>
             <p>
-                This website uses <strong>Google Analytics 4</strong> (Measurement ID <code>G-SBN1T1L8JZ</code>) to
-                understand aggregate readership, popular build guides, referral sources, and general device or
-                geographic trends. Analytics cookies are governed by your separate analytics consent choice.
+                With your analytics consent, this website loads <strong>Google Analytics 4</strong> (Measurement ID
+                <code>G-SBN1T1L8JZ</code>) to understand aggregate readership, popular build guides, referral sources,
+                and general device or geographic trends. Under Basic Consent Mode, GA4 does not load or set cookies
+                before analytics consent is granted, and it is controlled independently of advertising consent.
             </p>
             <p>
                 In addition to our on-site consent settings, you can opt out of Google Analytics across websites by
@@ -226,11 +225,12 @@
         <div class="section-block">
             <h2>4. Google AdSense &amp; Advertising</h2>
             <p>
-                This website is configured for <strong>Google AdSense</strong> (publisher ID
-                <code>pub-7308855805307493</code>; authorized in <a href="/ads.txt">/ads.txt</a>). Third-party
-                vendors, including Google, may use cookies or device identifiers to serve and measure advertisements
-                based on a visitor&rsquo;s prior visits to this website or other websites, subject to your separate
-                advertising consent preferences.
+                This website is verified for <strong>Google AdSense</strong> (publisher ID
+                <code>pub-7308855805307493</code>; authorized in <a href="/ads.txt">/ads.txt</a>; Auto Ads disabled).
+                Under Basic Consent Mode, Google AdSense advertising scripts do not load until advertising consent is
+                granted. When advertising consent is granted and ads are enabled, third-party vendors, including
+                Google, may use cookies or device identifiers to serve and measure advertisements based on a
+                visitor&rsquo;s prior visits to this website or other websites.
             </p>
             <p>
                 You may manage or opt out of personalized advertising at any time through our
@@ -275,7 +275,7 @@
                 requested URL) to deliver pages securely and protect against abuse, governed by
                 <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare&rsquo;s Privacy Policy</a>.
                 Your local consent preferences are stored in your browser&rsquo;s <code>localStorage</code>
-                (key <code>ls_consent_v1</code>) and are not transmitted to any custom backend server.
+                (key <code>ls_consent_v2</code>) and are not transmitted to any custom backend server.
             </p>
         </div>
 
