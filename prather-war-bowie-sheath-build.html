@@ -3,17 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- AdSense ownership verification -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7308855805307493"
-         crossorigin="anonymous"></script>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SBN1T1L8JZ"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-SBN1T1L8JZ');
-    </script>
+    <!-- AdSense site ownership verification (zero-script meta tag; Auto Ads disabled) -->
+    <meta name="google-adsense-account" content="ca-pub-7308855805307493">
+    <!-- Basic Consent Mode v2 controller: GA4 & AdSense tags stay blocked until consent -->
+    <script src="/consent.js"></script>
+    <!-- Google Certified CMP (Privacy & Messaging / Funding Choices) initializes independently -->
+    <script async src="https://fundingchoicesmessages.google.com/i/pub-7308855805307493?ers=1"></script>
+    <script>(function(){function signalGooglefcPresent(){if(!window.frames['googlefcPresent']){if(document.body){var iframe=document.createElement('iframe');iframe.style='width:0;height:0;border:none;z-index:-1000;left:-1000px;top:-1000px;display:none;';iframe.name='googlefcPresent';document.body.appendChild(iframe);}else{setTimeout(signalGooglefcPresent,0);}}}signalGooglefcPresent();})();</script>
     <title>Building a Randall-Style Sheath for the TOPS Prather War Bowie | Leathersheaths.net</title>
     <meta name="description" content="A quarter-inch tang, three welts, five layers of veg-tan. How I built a mahogany Randall-type sheath for the TOPS Prather War Bowie — and the stitching decision that made it possible.">
     <link rel="canonical" href="https://leathersheaths.net/prather-war-bowie-sheath-build">
@@ -153,6 +149,43 @@
         .card-btn:hover { background-color: var(--primary-hover) !important; }
 
         .updated { font-size: 0.8rem; color: #7a7266; font-style: italic; }
+        .site-nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px 18px;
+            padding: 10px 0 14px;
+            margin-bottom: 18px;
+            border-bottom: 1px solid #e3dac9;
+            font-size: 0.86rem;
+        }
+        .site-nav-brand { font-weight: 800; text-decoration: none; color: var(--primary) !important; letter-spacing: -0.2px; }
+        .site-nav-links { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+        .site-nav-links a { text-decoration: none; font-weight: 500; }
+        .site-nav-links a:hover, .site-nav-links a[aria-current="page"] { text-decoration: underline; font-weight: 700; }
+        .notice {
+            background: #f4eee1;
+            border: 1px solid #e3dac9;
+            padding: 16px 20px;
+            font-size: 0.9rem;
+            margin: 24px 0;
+        }
+        .site-footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px 0;
+            border-top: 1px solid #e3dac9;
+            font-size: 0.85rem;
+            color: #7a7266;
+        }
+        .site-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; margin-bottom: 10px; }
+        .site-footer-links button {
+            background: none; border: none; padding: 0; margin: 0; width: auto; display: inline;
+            font-size: inherit; color: var(--primary) !important; text-decoration: underline;
+            text-underline-offset: 2px; cursor: pointer;
+        }
+        .site-footer-note { margin: 6px 0; font-size: 0.8rem; color: #5a5045; }
     </style>
 <!-- Social sharing. Paste immediately before </head>, after the canonical link. -->
 <meta property="og:type" content="article">
@@ -220,7 +253,7 @@
       "author": { "@id": "https://leathersheaths.net/#chad" },
       "publisher": { "@id": "https://leathersheaths.net/#org" },
       "datePublished": "2026-07-09",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-11",
       "inLanguage": "en-US",
       "articleSection": "Knife sheath builds",
       "about": [
@@ -281,6 +314,18 @@
 </head>
 <body>
     <main class="container">
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="/" class="site-nav-brand">Leathersheaths.net</a>
+            <div class="site-nav-links">
+                <a href="/scout-carry">Scout Carry</a>
+                <a href="/lesche-pinpointer-sheath">Lesche Rigs</a>
+                <a href="/prather-war-bowie-sheath-build" aria-current="page">War Bowie</a>
+                <a href="/custom-leather-pricing-and-batching">Pricing</a>
+                <a href="/about">About</a>
+                <a href="/contact">Contact</a>
+                <a href="/privacy">Privacy</a>
+            </div>
+        </nav>
         <header class="hero">
             <h1>Building a Randall-Style Sheath for the TOPS Prather War Bowie</h1>
             <p>A quarter-inch tang, three welts, five layers of veg-tan — and the one decision that let it ride flat on a belt.</p>
@@ -294,6 +339,10 @@
 
         <div class="disclosure">
             <strong>Affiliate disclosure:</strong> The tool links below are affiliate links, and we may earn a small commission at no cost to you. Every tool named is one I actually used on this build. The leather is deliberately not linked &mdash; see below for why.
+        </div>
+
+        <div class="notice">
+            <strong>Archive notice:</strong> Physical custom leather production at Gill's Custom Leather has ended, and custom orders are no longer accepted. This page documents a previous build and the construction methods behind it.
         </div>
 
         <p>
@@ -563,8 +612,16 @@
         </p>
     </main>
 
-    <footer class="container" style="text-align: center; margin-top: 40px; padding: 20px 0; border-top: 1px solid #e3dac9; font-size: 0.85rem; color: #7a7266;">
-        &copy; 2026 Leathersheaths.net. All rights reserved.
+    <footer class="container site-footer">
+        <div class="site-footer-links">
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/privacy">Privacy Policy</a>
+            <button type="button" data-open-consent>Privacy &amp; Cookie Settings</button>
+        </div>
+        <div class="site-footer-note">Archive of past builds by Gill's Custom Leather &mdash; custom leather orders are no longer accepted.</div>
+        <div>&copy; 2026 Leathersheaths.net &middot; Gill's Custom Leather. All rights reserved. &middot; Site built by <a href="https://gilldigitalsolutions.com" target="_blank" rel="noopener">Gill Digital Solutions</a>.</div>
     </footer>
 
 </body>
