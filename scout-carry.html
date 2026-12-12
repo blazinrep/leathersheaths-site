@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- AdSense ownership verification -->
+    <!-- Consent Mode v2 default & CMP coordination (must load before AdSense & GA4) -->
+    <script src="/consent.js"></script>
+    <!-- AdSense ownership verification & Google certified CMP delivery (Auto Ads disabled) -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7308855805307493"
          crossorigin="anonymous"></script>
     <!-- Google tag (gtag.js) -->
@@ -167,6 +169,36 @@
             color: #7a7266;
             margin-top: 4px;
         }
+        .site-nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px 18px;
+            padding: 10px 0 14px;
+            margin-bottom: 18px;
+            border-bottom: 1px solid #e3dac9;
+            font-size: 0.86rem;
+        }
+        .site-nav-brand { font-weight: 800; text-decoration: none; color: var(--primary) !important; letter-spacing: -0.2px; }
+        .site-nav-links { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+        .site-nav-links a { text-decoration: none; font-weight: 500; }
+        .site-nav-links a:hover, .site-nav-links a[aria-current="page"] { text-decoration: underline; font-weight: 700; }
+        .site-footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px 0;
+            border-top: 1px solid #e3dac9;
+            font-size: 0.85rem;
+            color: #7a7266;
+        }
+        .site-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; margin-bottom: 10px; }
+        .site-footer-links button {
+            background: none; border: none; padding: 0; margin: 0; width: auto; display: inline;
+            font-size: inherit; color: var(--primary) !important; text-decoration: underline;
+            text-underline-offset: 2px; cursor: pointer;
+        }
+        .site-footer-note { margin: 6px 0; font-size: 0.8rem; color: #5a5045; }
     </style>
 <!-- Social sharing. Paste immediately before </head>, after the canonical link. -->
 <meta property="og:type" content="article">
@@ -204,7 +236,7 @@
       "url": "https://leathersheaths.net/",
       "founder": { "@id": "https://leathersheaths.net/#chad" },
       "sameAs": ["https://www.youtube.com/@SouthwestIron"],
-      "description": "Hand-built knife sheaths, metal detecting rigs and finds pouches. Not currently taking commissions; the site is the record of the work."
+      "description": "Hand-built knife sheaths, metal detecting rigs and finds pouches. Physical custom leather production has ended and custom orders are no longer accepted; the site documents previous builds and construction notes."
     },
     {
       "@type": "Person",
@@ -241,7 +273,7 @@
       "author": { "@id": "https://leathersheaths.net/#chad" },
       "publisher": { "@id": "https://leathersheaths.net/#org" },
       "datePublished": "2026-07-09",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-11",
       "inLanguage": "en-US",
       "articleSection": "Knife sheath builds",
       "about": [
@@ -352,6 +384,18 @@
 </head>
 <body>
     <main class="container">
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="/" class="site-nav-brand">Leathersheaths.net</a>
+            <div class="site-nav-links">
+                <a href="/scout-carry" aria-current="page">Scout Carry</a>
+                <a href="/lesche-pinpointer-sheath">Lesche Rigs</a>
+                <a href="/prather-war-bowie-sheath-build">War Bowie</a>
+                <a href="/custom-leather-pricing-and-batching">Pricing</a>
+                <a href="/about">About</a>
+                <a href="/contact">Contact</a>
+                <a href="/privacy">Privacy</a>
+            </div>
+        </nav>
         <header class="hero">
             <h1>Scout Carry Leather Sheath Conversions</h1>
             <p>Horizontal carry, explained by someone who's actually built it — not just written about it.</p>
@@ -390,8 +434,7 @@
         </table>
 
         <div class="notice">
-            <strong>These were never for sale &mdash; and Gill's Custom Leather isn't currently taking
-            commissions anyway.</strong> This page documents how they were built, the way the rest of this
+            <strong>These were never for sale &mdash; and physical custom leather production at Gill's Custom Leather has ended, so custom orders are no longer accepted.</strong> This page documents previous builds, the way the rest of this
             site does.
         </div>
 
@@ -578,8 +621,16 @@
         </div>
     </main>
 
-    <footer class="container" style="text-align: center; margin-top: 40px; padding: 20px 0; border-top: 1px solid #e3dac9; font-size: 0.85rem; color: #7a7266;">
-        &copy; 2026 Leathersheaths.net &middot; Gill's Custom Leather. All rights reserved.
+    <footer class="container site-footer">
+        <div class="site-footer-links">
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/privacy">Privacy Policy</a>
+            <button type="button" data-open-consent>Privacy &amp; Cookie Settings</button>
+        </div>
+        <div class="site-footer-note">Archive of past builds by Gill's Custom Leather &mdash; custom leather orders are no longer accepted.</div>
+        <div>&copy; 2026 Leathersheaths.net &middot; Gill's Custom Leather. All rights reserved. &middot; Site built by <a href="https://gilldigitalsolutions.com" target="_blank" rel="noopener">Gill Digital Solutions</a>.</div>
     </footer>
 
 </body>
